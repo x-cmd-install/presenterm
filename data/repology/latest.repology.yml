@@ -91,6 +91,17 @@
   origversion: null
   status: newest
   summary: A terminal slideshow presentation tool
+- repo: nix_stable_25_05
+  srcname: presenterm
+  visiblename: presenterm
+  version: 0.13.0
+  origversion: null
+  status: outdated
+  summary: Terminal based slideshow tool
+  maintainers:
+    - nixpkgs.bottle597@passfwd.com
+  licenses:
+    - BSD-2-Clause
 - repo: debian_14
   subrepo: forky/main
   srcname: rust-presenterm
@@ -145,6 +156,30 @@
     - nivit@freebsd.org
   categories:
     - textproc
+- repo: nix_stable_26_11
+  srcname: presenterm
+  visiblename: presenterm
+  version: 0.16.1
+  origversion: null
+  status: newest
+  summary: Terminal based slideshow tool
+  maintainers:
+    - gaetan@glepage.com
+    - nixpkgs.bottle597@passfwd.com
+  licenses:
+    - BSD-2-Clause
+- repo: nix_unstable
+  srcname: presenterm
+  visiblename: presenterm
+  version: 0.16.1
+  origversion: null
+  status: newest
+  summary: Terminal based slideshow tool
+  maintainers:
+    - gaetan@glepage.com
+    - nixpkgs.bottle597@passfwd.com
+  licenses:
+    - BSD-2-Clause
 - repo: gentoo
   srcname: app-misc/presenterm
   visiblename: app-misc/presenterm
@@ -209,20 +244,6 @@
     - Unicode-3.0
   categories:
     - app-misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: rust-presenterm
-  binnames:
-    - presenterm
-  visiblename: rust-presenterm
-  version: 0.16.1
-  origversion: 0.16.1+ds-1
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - weepingclown@debian.org
-  categories:
-    - universe/misc
 - repo: liguros_develop
   srcname: app-misc/presenterm
   visiblename: app-misc/presenterm
@@ -310,17 +331,6 @@
     - nixpkgs.bottle597@passfwd.com
   licenses:
     - BSD-2-Clause
-- repo: nix_stable_25_05
-  srcname: presenterm
-  visiblename: presenterm
-  version: 0.13.0
-  origversion: null
-  status: outdated
-  summary: Terminal based slideshow tool
-  maintainers:
-    - nixpkgs.bottle597@passfwd.com
-  licenses:
-    - BSD-2-Clause
 - repo: nix_stable_25_11
   srcname: presenterm
   visiblename: presenterm
@@ -333,18 +343,6 @@
   licenses:
     - BSD-2-Clause
 - repo: nix_stable_26_05
-  srcname: presenterm
-  visiblename: presenterm
-  version: 0.16.1
-  origversion: null
-  status: newest
-  summary: Terminal based slideshow tool
-  maintainers:
-    - gaetan@glepage.com
-    - nixpkgs.bottle597@passfwd.com
-  licenses:
-    - BSD-2-Clause
-- repo: nix_unstable
   srcname: presenterm
   visiblename: presenterm
   version: 0.16.1
@@ -372,17 +370,6 @@
     - BSD-2-Clause
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: presenterm
-  binname: presenterm
-  visiblename: presenterm
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: newest
-  summary: A markdown terminal slideshow tool
-  licenses:
-    - BSD-2-Clause
 - repo: pkgsrc_2026_2
   srcname: textproc/presenterm
   binname: presenterm
@@ -464,6 +451,20 @@
   visiblename: rust-presenterm
   version: 0.16.1
   origversion: 0.16.1+dfsg-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: rust-presenterm
+  binnames:
+    - presenterm
+  visiblename: rust-presenterm
+  version: 0.16.1
+  origversion: 0.16.1+ds-1
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
