@@ -38,7 +38,7 @@ Total: **25,830** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,029 · **Forks**: 214 · **Open issues**: 331 · **Contributors**: 70
+- **Stars**: 9,034 · **Forks**: 214 · **Open issues**: 331 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **25,830** lines of code across **110** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 3 | 2 | 4 | 0 |
-| last60d | 2026-10-15 | 0 | 8 | 3 | 4 | 4 | 11 |
-| 90d | 2026-09-15 | 0 | 10 | 3 | 5 | 4 | 13 |
-| last180d | 2026-06-17 | 0 | 16 | 4 | 9 | 6 | 19 |
-| 360d | 2025-12-19 | 2 | 50 | 7 | 34 | 20 | 65 |
-| last720d | 2024-12-24 | 11 | 282 | 9 | 156 | 48 | 696 |
+| 30d | 2026-11-16 | 0 | 3 | 3 | 1 | 4 | 0 |
+| last60d | 2026-10-17 | 0 | 8 | 3 | 4 | 4 | 11 |
+| 90d | 2026-09-17 | 0 | 10 | 3 | 5 | 4 | 13 |
+| last180d | 2026-06-19 | 0 | 16 | 4 | 9 | 6 | 19 |
+| 360d | 2025-12-21 | 2 | 50 | 7 | 34 | 20 | 65 |
+| last720d | 2024-12-26 | 11 | 282 | 9 | 155 | 48 | 692 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for presenterm lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T11:17:23Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T10:29:57Z._
