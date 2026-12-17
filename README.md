@@ -38,7 +38,7 @@ Total: **25,830** lines of code across **110** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,034 · **Forks**: 214 · **Open issues**: 331 · **Contributors**: 70
+- **Stars**: 9,035 · **Forks**: 214 · **Open issues**: 331 · **Contributors**: 70
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **25,830** lines of code across **110** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 3 | 3 | 1 | 4 | 0 |
-| last60d | 2026-10-17 | 0 | 8 | 3 | 4 | 4 | 11 |
-| 90d | 2026-09-17 | 0 | 10 | 3 | 5 | 4 | 13 |
-| last180d | 2026-06-19 | 0 | 16 | 4 | 9 | 6 | 19 |
-| 360d | 2025-12-21 | 2 | 50 | 7 | 34 | 20 | 65 |
-| last720d | 2024-12-26 | 11 | 282 | 9 | 155 | 48 | 692 |
+| 30d | 2026-11-17 | 0 | 1 | 3 | 1 | 4 | 0 |
+| last60d | 2026-10-18 | 0 | 8 | 3 | 4 | 4 | 11 |
+| 90d | 2026-09-18 | 0 | 10 | 3 | 5 | 4 | 13 |
+| last180d | 2026-06-20 | 0 | 16 | 4 | 9 | 5 | 19 |
+| 360d | 2025-12-22 | 2 | 49 | 7 | 34 | 20 | 65 |
+| last720d | 2024-12-27 | 11 | 282 | 9 | 153 | 48 | 690 |
 
 ## Release assets
 
@@ -84,6 +84,22 @@ Total: **25,830** lines of code across **110** files in the top 5 languages.
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz) | 3.6 MiB | `native/linux/x64/musl` |
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512) | 181 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **39** distros on [repology.org](https://repology.org/project/presenterm). **25** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.16.1` | ✅ latest |
+| Debian 14 | `0.16.1` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.15.1` | ⚠️ outdated |
+| Arch | `0.16.1` | ✅ latest |
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.16.1` | ✅ latest |
+| Void | `0.16.1` | ✅ latest |
+| Alpine edge | `0.16.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.16.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for presenterm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `presenterm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +109,4 @@ Install metadata for presenterm lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:29:57Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T03:43:33Z._
