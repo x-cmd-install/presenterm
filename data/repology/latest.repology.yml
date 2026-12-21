@@ -5,18 +5,6 @@
   origversion: null
   status: newest
   summary: A terminal slideshow presentation tool
-- repo: aur
-  srcname: presenterm-git
-  binname: presenterm-git
-  visiblename: presenterm-git
-  version: 0.2.1.r1.g0f901be
-  origversion: 0.2.1.r1.g0f901be-1
-  status: rolling
-  summary: A terminal slideshow tool
-  maintainers:
-    - pwnwriter@aur
-  licenses:
-    - BSD 2-Clause
 - repo: aerynos
   srcname: presenterm
   visiblename: presenterm
@@ -80,17 +68,6 @@
     - fallback-mnt-aosc@repology
   categories:
     - utils
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: presenterm
-  binname: presenterm
-  visiblename: presenterm
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: newest
-  summary: A markdown terminal slideshow tool
-  licenses:
-    - BSD-2-Clause
 - repo: arch
   subrepo: extra
   srcname: presenterm
@@ -102,6 +79,18 @@
   summary: A markdown terminal slideshow tool
   licenses:
     - BSD-2-Clause
+- repo: aur
+  srcname: presenterm-git
+  binname: presenterm-git
+  visiblename: presenterm-git
+  version: 0.2.1.r1.g0f901be
+  origversion: 0.2.1.r1.g0f901be-1
+  status: rolling
+  summary: A terminal slideshow tool
+  maintainers:
+    - pwnwriter@aur
+  licenses:
+    - BSD 2-Clause
 - repo: debian_14
   subrepo: forky/main
   srcname: rust-presenterm
@@ -123,7 +112,7 @@
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+ds-1
+  origversion: 0.16.1+ds-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -137,7 +126,7 @@
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+ds-1
+  origversion: 0.16.1+ds-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -220,6 +209,34 @@
     - Unicode-3.0
   categories:
     - app-misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: rust-presenterm
+  binnames:
+    - presenterm
+  visiblename: rust-presenterm
+  version: 0.16.1
+  origversion: 0.16.1+dfsg-2
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: rust-presenterm
+  binnames:
+    - presenterm
+  visiblename: rust-presenterm
+  version: 0.16.1
+  origversion: 0.16.1+ds-1
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - universe/misc
 - repo: liguros_develop
   srcname: app-misc/presenterm
   visiblename: app-misc/presenterm
@@ -264,6 +281,17 @@
   licenses:
     - BSD-2-Clause
 - repo: manjaro_testing
+  subrepo: extra
+  srcname: presenterm
+  binname: presenterm
+  visiblename: presenterm
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: newest
+  summary: A markdown terminal slideshow tool
+  licenses:
+    - BSD-2-Clause
+- repo: manjaro_unstable
   subrepo: extra
   srcname: presenterm
   binname: presenterm
@@ -443,28 +471,14 @@
     - weepingclown@debian.org
   categories:
     - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
   srcname: rust-presenterm
   binnames:
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+dfsg-2
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - weepingclown@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: rust-presenterm
-  binnames:
-    - presenterm
-  visiblename: rust-presenterm
-  version: 0.16.1
-  origversion: 0.16.1+ds-1
+  origversion: 0.16.1+ds-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
