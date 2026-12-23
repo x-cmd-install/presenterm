@@ -38,22 +38,22 @@ x install presenterm
 
 ## 流行度
 
-- **Star**: 9,040 · **Fork**: 214 · **开放 issue**: 331 · **贡献者**: 70
+- **Star**: 9,043 · **Fork**: 213 · **开放 issue**: 331 · **贡献者**: 70
 
 ## 累计统计
 
-- **发布数**: 23 · **已合并 PR**: 546 · **开放 PR**: 10 · **已关闭 issue**: 281 · **开放 issue**: 50 · **提交数**: 1551
+- **发布数**: 23 · **已合并 PR**: 546 · **开放 PR**: 9 · **已关闭 issue**: 281 · **开放 issue**: 50 · **提交数**: 1551
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 4 | 0 | 4 | 0 |
-| last60d | 2026-10-23 | 0 | 8 | 4 | 4 | 4 | 11 |
-| 90d | 2026-09-23 | 0 | 10 | 4 | 5 | 4 | 12 |
-| last180d | 2026-06-25 | 0 | 16 | 5 | 8 | 5 | 19 |
-| 360d | 2025-12-27 | 2 | 49 | 8 | 34 | 20 | 65 |
-| last720d | 2025-01-01 | 11 | 282 | 10 | 153 | 48 | 690 |
+| 30d | 2026-11-23 | 0 | 1 | 3 | 0 | 2 | 0 |
+| last60d | 2026-10-24 | 0 | 8 | 3 | 4 | 4 | 11 |
+| 90d | 2026-09-24 | 0 | 10 | 3 | 5 | 4 | 12 |
+| last180d | 2026-06-26 | 0 | 16 | 4 | 8 | 5 | 19 |
+| 360d | 2025-12-28 | 2 | 49 | 7 | 34 | 20 | 65 |
+| last720d | 2025-01-02 | 11 | 282 | 9 | 152 | 48 | 690 |
 
 ## Release 资产
 
@@ -84,6 +84,22 @@ x install presenterm
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz) | 3.6 MiB | `native/linux/x64/musl` |
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512) | 181 B | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/presenterm) 上共有 **39** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.16.1` | ✅ latest |
+| Debian 14 | `0.16.1` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.15.1` | ⚠️ outdated |
+| Arch | `0.16.1` | ✅ latest |
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.16.1` | ✅ latest |
+| Void | `0.16.1` | ✅ latest |
+| Alpine edge | `0.16.1` | ✅ latest |
+| openSUSE Tumbleweed | `0.16.1` | ✅ latest |
+
 ## 改进这些数据
 
 presenterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `presenterm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -93,4 +109,4 @@ presenterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T04:38:11Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T03:50:16Z._
