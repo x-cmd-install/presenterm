@@ -67,7 +67,7 @@
   binname: presenterm
   visiblename: presenterm
   version: 0.16.1
-  origversion: 0.16.1-1
+  origversion: 0.16.1-2
   status: newest
   summary: A markdown terminal slideshow tool
   licenses:
@@ -91,6 +91,17 @@
   origversion: null
   status: newest
   summary: A terminal slideshow presentation tool
+- repo: nix_stable_24_11
+  srcname: presenterm
+  visiblename: presenterm
+  version: 0.9.0
+  origversion: null
+  status: outdated
+  summary: Terminal based slideshow tool
+  maintainers:
+    - nixpkgs.bottle597@passfwd.com
+  licenses:
+    - BSD-2-Clause
 - repo: debian_14
   subrepo: forky/main
   srcname: rust-presenterm
@@ -98,7 +109,7 @@
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+ds-1
+  origversion: 0.16.1+ds-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -119,6 +130,20 @@
     - weepingclown@debian.org
   categories:
     - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: rust-presenterm
+  binnames:
+    - presenterm
+  visiblename: rust-presenterm
+  version: 0.16.1
+  origversion: 0.16.1+ds-3
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - misc
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: rust-presenterm
@@ -126,7 +151,7 @@
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+ds-2
+  origversion: 0.16.1+ds-3
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -145,18 +170,6 @@
     - nivit@freebsd.org
   categories:
     - textproc
-- repo: nix_stable_26_05
-  srcname: presenterm
-  visiblename: presenterm
-  version: 0.16.1
-  origversion: null
-  status: newest
-  summary: Terminal based slideshow tool
-  maintainers:
-    - gaetan@glepage.com
-    - nixpkgs.bottle597@passfwd.com
-  licenses:
-    - BSD-2-Clause
 - repo: nix_stable_26_11
   srcname: presenterm
   visiblename: presenterm
@@ -208,7 +221,7 @@
     - presenterm
   visiblename: rust-presenterm
   version: 0.16.1
-  origversion: 0.16.1+ds-1
+  origversion: 0.16.1+ds-2
   status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
@@ -293,7 +306,7 @@
   binname: presenterm
   visiblename: presenterm
   version: 0.16.1
-  origversion: 0.16.1-1
+  origversion: 0.16.1-2
   status: newest
   summary: A markdown terminal slideshow tool
   licenses:
@@ -305,17 +318,6 @@
   origversion: null
   status: outdated
   summary: A terminal based slideshow tool
-  maintainers:
-    - nixpkgs.bottle597@passfwd.com
-  licenses:
-    - BSD-2-Clause
-- repo: nix_stable_24_11
-  srcname: presenterm
-  visiblename: presenterm
-  version: 0.9.0
-  origversion: null
-  status: outdated
-  summary: Terminal based slideshow tool
   maintainers:
     - nixpkgs.bottle597@passfwd.com
   licenses:
@@ -339,6 +341,18 @@
   status: outdated
   summary: Terminal based slideshow tool
   maintainers:
+    - nixpkgs.bottle597@passfwd.com
+  licenses:
+    - BSD-2-Clause
+- repo: nix_stable_26_05
+  srcname: presenterm
+  visiblename: presenterm
+  version: 0.16.1
+  origversion: null
+  status: newest
+  summary: Terminal based slideshow tool
+  maintainers:
+    - gaetan@glepage.com
     - nixpkgs.bottle597@passfwd.com
   licenses:
     - BSD-2-Clause
@@ -471,6 +485,32 @@
     - weepingclown@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: rust-presenterm
+  binnames:
+    - presenterm
+  visiblename: rust-presenterm
+  version: 0.16.1
+  origversion: 0.16.1+ds-3
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - weepingclown@debian.org
+  categories:
+    - universe/misc
+- repo: vaur
+  srcname: presenterm-git
+  binname: presenterm-git
+  visiblename: presenterm-git
+  version: 0.2.1.r1.g0f901be
+  origversion: 0.2.1.r1.g0f901be-1
+  status: rolling
+  summary: A terminal slideshow tool
+  maintainers:
+    - pwnwriter@aur
+  licenses:
+    - BSD 2-Clause
 - repo: void_x86_64
   subrepo: x86_64
   srcname: presenterm
