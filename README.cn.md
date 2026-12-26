@@ -38,7 +38,7 @@ x install presenterm
 
 ## 流行度
 
-- **Star**: 9,047 · **Fork**: 214 · **开放 issue**: 331 · **贡献者**: 70
+- **Star**: 9,046 · **Fork**: 214 · **开放 issue**: 331 · **贡献者**: 70
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install presenterm
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 8 | 4 | 3 | 4 | 11 |
-| 90d | 2026-09-26 | 0 | 9 | 4 | 4 | 4 | 12 |
-| last180d | 2026-06-28 | 0 | 16 | 5 | 8 | 5 | 19 |
-| 360d | 2025-12-30 | 2 | 49 | 8 | 34 | 20 | 65 |
-| last720d | 2025-01-04 | 11 | 282 | 10 | 151 | 48 | 690 |
+| 30d | 2026-11-26 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 0 | 8 | 4 | 3 | 4 | 11 |
+| 90d | 2026-09-27 | 0 | 9 | 4 | 4 | 4 | 12 |
+| last180d | 2026-06-29 | 0 | 16 | 5 | 8 | 5 | 19 |
+| 360d | 2025-12-31 | 2 | 49 | 8 | 34 | 20 | 65 |
+| last720d | 2025-01-05 | 11 | 282 | 10 | 151 | 48 | 690 |
 
 ## Release 资产
 
@@ -84,22 +84,6 @@ x install presenterm
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz) | 3.6 MiB | `native/linux/x64/musl` |
 | [presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512](https://github.com/mfontanini/presenterm/releases/download/v0.16.1/presenterm-0.16.1-x86_64-unknown-linux-musl.tar.gz.sha512) | 181 B | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/presenterm) 上共有 **42** 个发行版报告此项目。**27** 个 ✅ 已是最新上游版本，**12** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.16.1` | ✅ latest |
-| Debian 14 | `0.16.1` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.15.1` | ⚠️ outdated |
-| Arch | `0.16.1` | ✅ latest |
-| Homebrew | `0.16.1` | ✅ latest |
-| Nix unstable | `0.16.1` | ✅ latest |
-| Void | `0.16.1` | ✅ latest |
-| Alpine edge | `0.16.1` | ✅ latest |
-| openSUSE Tumbleweed | `0.16.1` | ✅ latest |
-
 ## 改进这些数据
 
 presenterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `presenterm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -109,4 +93,4 @@ presenterm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T03:39:11Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T03:37:03Z._
